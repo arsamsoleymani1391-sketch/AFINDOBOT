@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
+import type { FormEvent } from 'react';
 import {
-  ArrowLeft, ArrowUpLeft, BadgeCheck, Camera, Check, ChevronDown,
-  CircleHelp, Compass, Globe2, ImagePlus, Languages, Link2, Menu,
-  Moon, QrCode, Search, ShieldCheck, Sparkles, Sun, Upload, UserRound,
-  WalletCards, X
+  ArrowLeft, BadgeCheck, Check, CircleHelp, Compass, Globe2,
+  ImagePlus, Languages, Link2, Moon, QrCode, Search, ShieldCheck,
+  Sparkles, Sun, Upload, UserRound, WalletCards, X
 } from 'lucide-react';
 
 type Section = 'discover' | 'compare' | 'connect';
@@ -130,7 +130,7 @@ function App() {
     setNotice('');
   };
 
-  const submitSearch = (event: React.FormEvent) => {
+  const submitSearch = (event: FormEvent) => {
     event.preventDefault();
     setNotice(t.soon);
   };
